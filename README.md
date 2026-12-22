@@ -1,129 +1,171 @@
-# Quantum Computational Modelling of Frustrated Magnetic Materials and Spin Systems
+# QUANTUM COMPUTATIONAL MODELLING
 
-An independent academic research and engineering platform for investigating magnetic spin systems, geometric frustration, Ising and Heisenberg Hamiltonians, classical statistical mechanics, and local quantum-simulation approaches.
+\<p align="center">   \<strong>Exploring Quantum Systems Through Computational Models, Simulation, and Mathematical Analysis\</strong> \</p>
 
-> **Current Build Status:** **Phase 1 — Foundation and Design**
-> Interactive 3D lattice preview, Forest Voltage design system, all 9 module workspaces, FastAPI health/metadata/configuration-validation API, and Phase 1 tests are implemented. Backend physics solvers, Monte Carlo/annealing engines, VQE integration, and SQLite persistence are scheduled for Phases 2–5.
+\<p align="center">   \<img src="[https://img.shields.io/badge/Domain-Quantum%20Computing-purple](https://img.shields.io/badge/Domain-Quantum%20Computing-purple)" />   \<img src="[https://img.shields.io/badge/Focus-Computational%20Modelling-orange](https://img.shields.io/badge/Focus-Computational%20Modelling-orange)" />   \<img src="[https://img.shields.io/badge/Category-Scientific%20Research-blue](https://img.shields.io/badge/Category-Scientific%20Research-blue)" />   \<img src="[https://img.shields.io/badge/Status-Research%20Prototype-success](https://img.shields.io/badge/Status-Research%20Prototype-success)" /> \</p>
 
-## 1. Visual Identity — Forest Voltage
+---
 
-| Token | Hex | Role |
-|---|---|---|
-| Forest Black | `#111A13` | Primary laboratory background |
-| Secondary Background | `#19231B` | Sidebar and sunken panels |
-| Elevated Surface | `#202D22` | Cards and control surfaces |
-| Deep Forest | `#24432B` | Active states and instrument panels |
-| Computational Green | `#75B843` | Satisfied bonds and primary accents |
-| Electric Lime | `#C8E84A` | Highlights, active indicators, telemetry |
-| Research Orange | `#EF8738` | Energy emphasis, frustrated/competing bonds |
-| Light Surface | `#F0F3E9` | High-contrast documentation accents |
-| Main Text | `#E8EDE2` | Primary foreground typography |
-| Muted Text | `#9EAC9B` | Secondary labels and captions |
-| Borders | `#354637` | Hairline structural grid borders |
+## Overview
 
-## 2. Scientific Motivation & Models
+**Quantum Computational Modelling** is a computational research project focused on exploring quantum computing concepts through mathematical modelling, algorithmic implementation, and simulation-based experimentation.
 
-- **Ising Model:** `H = −J ∑⟨i,j⟩ sᵢsⱼ − h ∑ᵢ sᵢ` (`sᵢ ∈ {−1, +1}`; `J > 0` FM, `J < 0` AFM)
-- **Classical Heisenberg Model:** `H = J ∑⟨i,j⟩ Sᵢ · Sⱼ` (`|Sᵢ| = 1`; `J > 0` AFM, `J < 0` FM)
-- **Lattice Geometries:** Square (`z = 4`), Triangular (`z = 6`), Kagome (`z = 4`, 3-site basis), Honeycomb (`z = 3`, 2-site basis)
+The project investigates how quantum computational principles can be represented, simulated, and analyzed using computational techniques.
 
-No quantum hardware is connected in Phase 1, and no claim of quantum advantage or novel material discovery is made.
+It provides an experimental environment for understanding quantum states, quantum operations, computational behaviour, and potential applications of quantum algorithms.
 
-## 3. Repository Structure
+## Problem Statement
 
-```text
-.
-├── frontend/                  # React + TypeScript + Vite + Tailwind + Three.js/R3F
-│   ├── src/components/        # layout, lattice (SpinLattice3D), shared UI
-│   ├── src/hooks/             # LabContext (shared config + live backend telemetry)
-│   ├── src/pages/             # All 9 application pages
-│   ├── src/services/          # Typed FastAPI client
-│   ├── src/types/             # Shared TypeScript definitions
-│   └── src/utils/             # Deterministic 4-lattice 3D geometry generator
-├── backend/                   # Python + FastAPI + Pydantic + NumPy
-│   ├── app/api/               # /api/health, /api/system/status, /api/system/validate-config
-│   ├── app/core/              # Settings, model/lattice registries, phase matrix
-│   ├── app/schemas/           # Pydantic schemas
-│   ├── app/models|services|simulations|quantum|storage/  # Reserved for Phases 2-5
-│   ├── tests/                 # Phase 1 pytest API tests
-│   └── requirements.txt
-├── docs/
-│   ├── architecture.md
-│   ├── scientific-methodology.md
-│   └── screenshots/           # Populate with actual screenshots after running
-├── .env.example
-├── .gitignore
-└── README.md
+Traditional computational approaches face limitations when modelling certain complex quantum phenomena and high-dimensional computational systems.
+
+Understanding quantum behaviour requires specialized mathematical representations and computational methods.
+
+This project explores computational approaches to:
+
+- Represent quantum states mathematically.
+- Model quantum operations and transformations.
+- Simulate quantum computational processes.
+- Study quantum algorithm behaviour.
+- Analyze computational outputs.
+- Investigate optimization opportunities in quantum systems.
+
+## Project Objectives
+
+- Develop computational representations of quantum systems.
+- Explore quantum state modelling and simulation.
+- Understand quantum gates and circuit operations.
+- Implement and experiment with quantum algorithms.
+- Analyze simulation outputs and computational behaviour.
+- Establish a foundation for further quantum computing research.
+
+## Core Research Areas
+
+### 1. Quantum State Modelling
+
+Study the mathematical representation of quantum states using state vectors and complex amplitudes.
+
+### 2. Quantum Gate Operations
+
+Explore fundamental quantum gates and their transformations on quantum states.
+
+### 3. Quantum Circuit Simulation
+
+Represent quantum operations as computational circuits and investigate their outputs.
+
+### 4. Quantum Algorithm Exploration
+
+Study quantum algorithms and their computational principles through simulation.
+
+### 5. Computational Analysis
+
+Analyze experimental outputs, state transformations, and computational behaviour.
+
+### 6. Mathematical Modelling
+
+Use mathematical representations to understand quantum systems and their computational properties.
+
+## Technology Stack
+
+The exact technologies depend on the implemented modules.
+
+Potential technologies include:
+
+- Python
+- NumPy
+- Matplotlib
+- Qiskit
+- Quantum circuit simulators
+- Scientific computing libraries
+- React and TypeScript (if used in the interface)
+
+## Computational Workflow
+
+1. Define the quantum computational problem.
+2. Establish the mathematical model.
+3. Represent the required quantum states.
+4. Configure quantum operations and circuits.
+5. Execute computational simulations.
+6. Collect and analyze simulation outputs.
+7. Interpret the computational results.
+
+## Applications and Research Potential
+
+- Quantum algorithm experimentation.
+- Quantum circuit analysis.
+- Quantum state simulation.
+- Scientific computational modelling.
+- Optimization research.
+- Quantum information processing.
+- Educational and experimental quantum computing.
+
+## Expected Outcomes
+
+- Computational models of quantum systems.
+- Simulation-based experimentation.
+- Better understanding of quantum operations.
+- Mathematical and computational analysis.
+- A foundation for advanced quantum research.
+
+## Future Scope
+
+- Advanced quantum algorithm implementations.
+- Larger quantum circuit simulations.
+- Quantum hardware integration.
+- Comparative analysis of classical and quantum approaches.
+- More advanced mathematical modelling.
+- Research using real-world scientific computing problems.
+
+## Installation and Execution
+
+### Prerequisites
+
+- Python 3.10+
+- Git
+- VS Code (recommended)
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Bhakti2007-hub/Quantum-Computational-Modelling.git
+cd Quantum-Computational-Modelling
 ```
 
-## 4. Running Locally (Windows PowerShell)
+### Install Dependencies
 
-### Backend (FastAPI)
-
-```powershell
-cd backend
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+```bash
 pip install -r requirements.txt
-uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-Interactive OpenAPI docs: `http://127.0.0.1:8000/docs`
+### Run the Project
 
-### Frontend (Vite + React)
+Use the entry-point command configured in the project.
 
-Open a second PowerShell terminal:
+For example, if the project uses a Python application:
 
-```powershell
-cd frontend
-npm install
-npm run dev
+```bash
+python app.py
 ```
 
-Application URL: `http://127.0.0.1:5173`
+## Author
 
-## 5. Testing (Phase 1)
+**Bhakti Shinde**
 
-```powershell
-# Backend API tests
-cd backend
-.\.venv\Scripts\Activate.ps1
-pytest
+B.Tech Information Technology
 
-# Frontend typecheck & production build
-cd frontend
-npm run typecheck
-npm run build
-```
+Interests:
 
-## 6. API Endpoints (Phase 1)
+- Quantum Computing
+- Computational Modelling
+- Scientific Computing
+- Artificial Intelligence
+- Mathematical Optimization
 
-- `GET /` — Service banner
-- `GET /api/health` — Health status, uptime, Python/NumPy/SciPy/SQLAlchemy/Qiskit availability
-- `GET /api/system/status` — Model registry, lattice registry, phase matrix
-- `GET /api/models` — Supported Hamiltonian definitions & sign conventions
-- `GET /api/lattices/metadata` — Supported lattice topology metadata
-- `POST /api/system/validate-config` — Validates model, geometry, dimensions, `J`, `h`, `T`, boundary conditions
+GitHub: [https://github.com/Bhakti2007-hub](https://github.com/Bhakti2007-hub)
 
-## 7. Screenshots
+LinkedIn: [https://linkedin.com/in/bhakti-shinde](https://linkedin.com/in/bhakti-shinde)
 
-Screenshots will be placed in `docs/screenshots/` once captured from a live running instance. No placeholder or fabricated images are committed.
+---
 
-## 8. Research References
-
-- Nature Reviews Materials — https://www.nature.com/natrevmats/
-- APS Physical Review — https://journals.aps.org/
-- IBM Quantum Learning — https://quantum.cloud.ibm.com/learning
-- Qiskit Documentation — https://docs.quantum.ibm.com/
-- arXiv — https://arxiv.org/
-
-## 9. Limitations & Roadmap
-
-- Phase 1 computes only geometry preview coordinates and single-plaquette Ising bond arithmetic; full backend Hamiltonian/energy/magnetization solvers begin in **Phase 2**.
-- Classical Monte Carlo & Simulated Annealing begin in **Phase 3**.
-- Optional Qiskit local VQE simulation begins in **Phase 4**.
-- SQLite persistence, archive comparisons, and export begin in **Phase 5**.
-
-## 10. Author
-
-Independent academic research and engineering project. Not an official collaboration with any university, laboratory, or research organization.
+\<p align="center">
+&#x20; \<strong>Exploring the future of computation through quantum modelling and simulation.\</strong>
+\</p>

@@ -1,3 +1,4 @@
+
 # QUANTUM COMPUTATIONAL MODELLING
 
 \<p align="center">   \<strong>Exploring Quantum Systems Through Computational Models, Simulation, and Mathematical Analysis\</strong> \</p>
@@ -169,3 +170,7 @@ LinkedIn: [https://linkedin.com/in/bhakti-shinde](https://linkedin.com/in/bhakti
 \<p align="center">
 &#x20; \<strong>Exploring the future of computation through quantum modelling and simulation.\</strong>
 \</p>
+=======
+# Quantum-Computational-Modelling
+A quantum computational modelling platform exploring quantum algorithms, mathematical simulations, computational experiments, and optimization techniques for advanced scientific problem-solving.
+>>>>>>> d30e4ae0159b0f0387ba5f170946275bc0e367c5

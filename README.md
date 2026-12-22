@@ -1,10 +1,5 @@
 
 # QUANTUM COMPUTATIONAL MODELLING
-
-\<p align="center">   \<strong>Exploring Quantum Systems Through Computational Models, Simulation, and Mathematical Analysis\</strong> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Domain-Quantum%20Computing-purple](https://img.shields.io/badge/Domain-Quantum%20Computing-purple)" />   \<img src="[https://img.shields.io/badge/Focus-Computational%20Modelling-orange](https://img.shields.io/badge/Focus-Computational%20Modelling-orange)" />   \<img src="[https://img.shields.io/badge/Category-Scientific%20Research-blue](https://img.shields.io/badge/Category-Scientific%20Research-blue)" />   \<img src="[https://img.shields.io/badge/Status-Research%20Prototype-success](https://img.shields.io/badge/Status-Research%20Prototype-success)" /> \</p>
-
 ---
 
 ## Overview

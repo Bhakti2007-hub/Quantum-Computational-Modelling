@@ -161,10 +161,7 @@ GitHub: [https://github.com/Bhakti2007-hub](https://github.com/Bhakti2007-hub)
 LinkedIn: [https://linkedin.com/in/bhakti-shinde](https://linkedin.com/in/bhakti-shinde)
 
 ---
-
-\<p align="center">
-&#x20; \<strong>Exploring the future of computation through quantum modelling and simulation.\</strong>
-\</p>
+Exploring the future of computation through quantum modelling and simulation.
 =======
 # Quantum-Computational-Modelling
 A quantum computational modelling platform exploring quantum algorithms, mathematical simulations, computational experiments, and optimization techniques for advanced scientific problem-solving.

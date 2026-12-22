@@ -1,0 +1,161 @@
+"""Scientific metadata registries for models, lattices, and implementation phases."""
+
+from typing import Any, Dict, List
+
+
+MODEL_REGISTRY: List[Dict[str, Any]] = [
+    {
+        "id": "ising",
+        "name": "Ising Model",
+        "equation": "H = -J sum_{<i,j>} s_i s_j - h sum_i s_i",
+        "spin_space": "Discrete scalar s_i in {-1, +1}",
+        "sign_convention": "J > 0 favors ferromagnetic (parallel) alignment; J < 0 favors antiferromagnetic (antiparallel) alignment. h > 0 favors s_i = +1.",
+        "parameters": [
+            {
+                "symbol": "J",
+                "name": "Exchange Interaction",
+                "default": 1.0,
+                "min": -5.0,
+                "max": 5.0,
+                "step": 0.1,
+                "unit": "energy (dimensionless, k_B = 1)",
+                "description": "Coupling strength between nearest-neighbor spins.",
+            },
+            {
+                "symbol": "h",
+                "name": "External Magnetic Field",
+                "default": 0.0,
+                "min": -5.0,
+                "max": 5.0,
+                "step": 0.1,
+                "unit": "energy (dimensionless, k_B = 1)",
+                "description": "Uniform longitudinal magnetic field acting on each spin.",
+            },
+            {
+                "symbol": "T",
+                "name": "Temperature",
+                "default": 2.27,
+                "min": 0.01,
+                "max": 10.0,
+                "step": 0.05,
+                "unit": "energy (k_B T / |J|)",
+                "description": "Thermal energy scale controlling Boltzmann spin-flip probabilities.",
+            },
+        ],
+        "status": "schema_ready_phase1_engine_phase2",
+    },
+    {
+        "id": "heisenberg",
+        "name": "Classical Heisenberg Model",
+        "equation": "H = J sum_{<i,j>} S_i . S_j",
+        "spin_space": "Unit 3-vector S_i in S^2 (|S_i| = 1)",
+        "sign_convention": "J > 0 favors antiferromagnetic (antiparallel) alignment; J < 0 favors ferromagnetic (parallel) alignment. Note the sign reversal relative to the Ising convention above.",
+        "parameters": [
+            {
+                "symbol": "J",
+                "name": "Exchange Interaction",
+                "default": 1.0,
+                "min": -5.0,
+                "max": 5.0,
+                "step": 0.1,
+                "unit": "energy (dimensionless, k_B = 1)",
+                "description": "Isotropic Heisenberg exchange coupling between nearest-neighbor 3D spin vectors.",
+            },
+            {
+                "symbol": "T",
+                "name": "Temperature",
+                "default": 1.5,
+                "min": 0.01,
+                "max": 10.0,
+                "step": 0.05,
+                "unit": "energy (k_B T / |J|)",
+                "description": "Thermal energy scale controlling continuous vector fluctuations.",
+            },
+        ],
+        "status": "schema_ready_phase1_engine_phase2",
+    },
+]
+
+LATTICE_REGISTRY: List[Dict[str, Any]] = [
+    {
+        "id": "square",
+        "name": "Square Lattice",
+        "coordination_number": 4,
+        "basis_sites_per_cell": 1,
+        "bipartite": True,
+        "geometrically_frustrated_afm": False,
+        "description": "Two-dimensional Bravais lattice with orthogonal basis vectors. Bipartite structure allows unfrustrated Néel antiferromagnetic order.",
+        "default_nx": 4,
+        "default_ny": 4,
+        "max_dim": 8,
+    },
+    {
+        "id": "triangular",
+        "name": "Triangular Lattice",
+        "coordination_number": 6,
+        "basis_sites_per_cell": 1,
+        "bipartite": False,
+        "geometrically_frustrated_afm": True,
+        "description": "Close-packed 2D lattice built from edge-sharing triangular plaquettes. Classic prototype for geometric frustration under antiferromagnetic interactions.",
+        "default_nx": 4,
+        "default_ny": 4,
+        "max_dim": 7,
+    },
+    {
+        "id": "kagome",
+        "name": "Kagome Lattice",
+        "coordination_number": 4,
+        "basis_sites_per_cell": 3,
+        "bipartite": False,
+        "geometrically_frustrated_afm": True,
+        "description": "Corner-sharing triangular network with 3 sites per unit cell. Lower coordination enhances frustration and ground-state degeneracy.",
+        "default_nx": 3,
+        "default_ny": 3,
+        "max_dim": 5,
+    },
+    {
+        "id": "honeycomb",
+        "name": "Honeycomb Lattice",
+        "coordination_number": 3,
+        "basis_sites_per_cell": 2,
+        "bipartite": True,
+        "geometrically_frustrated_afm": False,
+        "description": "Two-sublattice hexagonal network with 3 nearest neighbors per site. Bipartite for nearest-neighbor exchange; frustration emerges with competing longer-range or bond-dependent couplings.",
+        "default_nx": 3,
+        "default_ny": 3,
+        "max_dim": 6,
+    },
+]
+
+PHASE_MATRIX: List[Dict[str, Any]] = [
+    {
+        "phase": 1,
+        "name": "Foundation and Design",
+        "status": "active",
+        "summary": "Project architecture, Forest Voltage design system, all 9 module shells, interactive 3D lattice preview, FastAPI health & config validation endpoints.",
+    },
+    {
+        "phase": 2,
+        "name": "Scientific Computing Engine",
+        "status": "planned",
+        "summary": "Backend lattice generator, Ising & Heisenberg Hamiltonian calculations, magnetization, local interaction energy, frustration analysis, unit tests.",
+    },
+    {
+        "phase": 3,
+        "name": "Classical Simulation Laboratory",
+        "status": "planned",
+        "summary": "Metropolis Monte Carlo, simulated annealing, convergence curves, reproducible random seeds, temperature & parameter sweeps.",
+    },
+    {
+        "phase": 4,
+        "name": "Quantum Computing Laboratory",
+        "status": "planned",
+        "summary": "Spin-to-qubit mapping, Pauli operator decomposition, parameterized quantum circuit visualization, VQE simulator framework.",
+    },
+    {
+        "phase": 5,
+        "name": "Persistence and Finalization",
+        "status": "planned",
+        "summary": "SQLite experiment archive, comparison views, CSV/JSON export, end-to-end verification, full documentation & screenshots.",
+    },
+]

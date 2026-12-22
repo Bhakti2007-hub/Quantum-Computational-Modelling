@@ -1,0 +1,15 @@
+# Phase 1 — Core Backend Dependencies
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+numpy==2.1.3
+pytest==8.3.4
+httpx==0.28.1
+
+# Scheduled for later phases (uncomment as needed):
+# scipy==1.14.1          # Phase 2/3 numerical optimization
+# sqlalchemy==2.0.36     # Phase 5 SQLite persistence
+# qiskit==1.3.1          # Phase 4 optional quantum circuit/VQE backend
+# qiskit-aer==0.15.1     # Phase 4 optional local statevector/simulator backend
